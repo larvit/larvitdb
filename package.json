@@ -1,14 +1,14 @@
 {
   "name": "larvitdb",
-  "version": "3.2.165",
+  "version": "3.2.166",
   "description": "DB wrapper module for node.js",
   "main": "index.js",
   "directories": {
     "test": "test"
   },
   "dependencies": {
-    "larvitutils": "5.1.220",
-    "mysql2": "3.26.6"
+    "larvitutils": "5.1.221",
+    "mysql2": "3.27.0"
   },
   "devDependencies": {
     "eslint": "8.57.1",
